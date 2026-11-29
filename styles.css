@@ -154,6 +154,12 @@ h3 {
     font-size: 24px;
 }
 
+h4 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 16px;
+    color: var(--accent)
+}
+
 /* STAKEHOLDER ANALYSIS TABLE */
 
 .table-container {
@@ -486,9 +492,10 @@ h3 {
 /* Content and media */
 .paragraph-box {
     margin: 28px;
-    font-size: 16px;
+    font-size: 20px;
 
 }
+
 
 .container {
     margin-left: 30px;

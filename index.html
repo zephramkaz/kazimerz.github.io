@@ -66,8 +66,8 @@
 
                     <div class="actions">
 
-                        <a class="btn ghost" href="assets/ME382-Homework-7.pdf" download>
-                            Download full design ↓
+                        <a class="btn ghost" href="assets/detailed-design-2.pdf" download>
+                            Download design ↓
                         </a>
 
                     </div>
@@ -1761,27 +1761,219 @@
                     <div class="section-heading">
                         <h2>
                             <span class="accent">G.</span>
-                            CAD Model
+                            Detailed Design 1.0
                         </h2>
                     </div>
+
+                    <p class="paragraph-box">
+                        After choosing Spring Power as the concept to move forward with a Detailed
+                        CAD assembly of the system was put together. The first page includes a diagram
+                        which lays out the general mechatronic system at play in the system.
+                    </p>
+
+                    <figure class="card">
+                        <iframe src="assets/detailed-design-1.pdf#toolbar=0&navpanes=0&view=FitH" width="100%"
+                            height="500" style="border: none;" title="Detailed Design Version 1.0">
+                        </iframe>
+                        <figcaption>Detailed Design Version 1.0</figcaption>
+                    </figure>
+
 
                     <!-- ELEMENT H -->
                     <div class="section-heading">
-
                         <h2>
                             <span class="accent">H.</span>
-                            Engineering Analysis
-                        </h2>
-
-                    </div>
-
-                    <!-- ELEMENT I -->
-                    <div class="section-heading">
-                        <h2>
-                            <span class="accent">I.</span>
-                            Simulation, Testing, and Data Collection
+                            Analysis & Iteration
                         </h2>
                     </div>
+
+                    <p class="paragraph-box">
+                        After development of a more detailed design for the Spring Power system. Further analysis was
+                        conducted in order to gain insight into the theoretical functionality of the system
+                        and to guide further iteration.
+                    </p>
+
+                    <h3> Computational Analyses </h3>
+
+
+                    <h4>Required Screw Rotation </h4>
+
+                    <figure class="card">
+                        <iframe src="assets/detailed-analysis-1.pdf#toolbar=0&navpanes=0&view=FitH" width="100%"
+                            height="500" style="border: none;" title="Detailed Analysis: Required Screw Rotation">
+                        </iframe>
+                        <figcaption>Detailed Analysis: Required Screw Rotation</figcaption>
+                    </figure>
+
+                    <p class="paragraph-box">
+                        This analysis determined an amount for which the screw connected to gear 2 must be
+                        screwed in to achieve the appropriate compressive spring displacement. It determined
+                        that to achieve an approximate output force of 4 N the spring displacement must be 1.889
+                        mm, which requires the screw to rotate 340.2 degrees. An attempt to account for
+                        inaccuracies due to the approximation of the coefficient of kinetic and static friction for a
+                        required rotation of one and a half turns is set. This yields a spring displacement of 3 mm
+                        and about 6.4 N of output force.
+                    </p>
+
+                    <h4>Theoretical Torque Efficiency </h4>
+
+                    <figure class="card">
+                        <iframe src="assets/detailed-analysis-2.pdf#toolbar=0&navpanes=0&view=FitH" width="100%"
+                            height="500" style="border: none;" title="Detailed Analysis: Theoretical Torque Efficiency">
+                        </iframe>
+                        <figcaption>Detailed Analysis: Theoretical Torque Efficiency</figcaption>
+                    </figure>
+
+                    <p class="paragraph-box">
+                        This analysis attempts to characterize the required torque to overcome the resistance to
+                        the applied torque of the motor at the screw base. The resistance is modeled using a fluid
+                        dynamic/mechanics of materials approach to bearing stress. The formula for the resistive
+                        moment was derived in earlier analyses for different systems and used as an
+                        approximation given similar geometry. This is of course a simplification as the geometry in
+                        question is much more complex given the screw geometry. The analysis fails to account for
+                        the additional surface area due to the threads and the force transfer at the threads.
+                        Nonetheless, an approximate gear efficient of 97.3% was calculated using this method. In
+                        reality, the efficiency may prove to be within the range of 65-85% due to the complex screw
+                        geometry and the uncounted for frictional and pressure added on by loading gear 1 above
+                    </p>
+
+                    <h4>Effect of Torque Efficiency on Required Screw Rotation and Time </h4>
+
+                    <figure class="card">
+                        <iframe src="assets/detailed-analysis-3.pdf#toolbar=0&navpanes=0&view=FitH" width="100%"
+                            height="500" style="border: none;"
+                            title="Detailed Analysis: Effect of Torque Efficiency on Required Screw Rotation and Time ">
+                        </iframe>
+                        <figcaption>Detailed Analysis: Effect of Torque Efficiency on Required Screw Rotation and Time
+                        </figcaption>
+                    </figure>
+
+                    <p class="paragraph-box">
+                        This analysis shows that for the appropriate
+                        displacement of the spring to be met, the micro worm gear motor will have to be on for
+                        about 6.2 s. The analysis considers the loss in torque due to the gear efficiency by
+                        assuming that the loss in torque is proportional to the loss in angular speed efficiency. As
+                        stated in the previous analysis, the gearing efficiency will likely prove to be lower. In this
+                        case, the time required to keep the micro worm gear motor on will increase as the torque
+                        efficiency decreases. Finally, the energy required to power the motor with the supposed gear
+                        efficiency taken into account is considered. A smaller efficiency means more power will need
+                        to be supplied to the motor to achieve any given output torque. With the current supposed
+                        efficiency
+                        the output torque can be achieved with the input power head-room remaining.
+                    </p>
+
+
+
+                    <h3> Design for Manufacturing Analysis </h3>
+
+                    <p class="paragraph-box">
+                        Qualitative analysis was conducted with an emphasis on design for manufacturability.
+                        This qualitative analysis inevitably brought on changes that are layed out and applied
+                        to detailed design version 2.0 (current final). Note: Not all changes are reflected in the
+                        discussions below.
+                    </p>
+
+                    <h4> Gravity Assisted Orientation </h4>
+
+                    <p class="paragraph-box">
+                        The most prominent change is the new orientation of mitre gear 1. Previously, an entirely
+                        separate cart was utilized to house the motor, and the gear was positioned on a plane on
+                        the side of mitre gear 2. The original design required more parts and, in the case of the track
+                        and
+                        cart mounting, more risk of assembly inaccuracies because the original track was meant
+                        to be tap screw by the assembler to ensure proper gear meshing. The new design not only
+                        rids of that, but also the requirement for wheels and d – bore pins. Lastly, Mitre Gear 1's
+                        meshing capability and the coupling mechanism's design are now assisted by gravity. In this way
+                        these design change, along with others, take into account the effects of gravity.
+                    </p>
+
+                    <h4> The Coupling Mechanism's Purposeful High Part Count </h4>
+
+                    <p class="paragraph-box">
+                        The coupling mechanism is meant to ensure that gear 1 traverses
+                        linearly with the motion of the screw. Without it, the gears wouldn't maintain
+                        meshing. The coupling mechanism has gone from being a part of the gears to a
+                        separate/modular mechanism. This design choice is antithetical to the principle of part
+                        reduction.
+                        In fact, it is feasible to construct the coupling mechanism as 2
+                        components instead of 5 (2 fasteners). However, the assembler is now able to finely tune
+                        the meshing between gear 1 and gear 2. In this way, it has gained the advantage of enabling
+                        the gearing mechanism as a whole from withstanding manufacturing inaccuracies with the addition
+                        of some
+                        added complexity for the assembler. Future design iterations for which real world testing has
+                        been done would provide a sense of
+                        confidence in dimensional tolerances and fits that would enable the transition of the coupling
+                        mechanism to only 2 components.
+                    </p>
+
+                    <h4> Materials Selection and Considerations </h4>
+
+                    <p class="paragraph-box">
+                        The fasteners were all chosen to be steel 4.6 and 6 because this is a standard material
+                        choice for the already standard fastener sizes. Of the fasteners, only two would need to be
+                        custom made. This is the ISO 4017 M1.4 x 18 screw. The ISO 4017 M1.4 x X screws don't
+                        typically come in a length of 18 mm. The closest standard length is 16 mm, but this doesn't
+                        appropriately clear the depth of the motor and its housing. For this fastener steel was
+                        chosen as ideally the custom screw would be as close to the other standard fasteners as
+                        possible.
+                    </p>
+
+                    <p class="paragraph-box">
+                        The choice of plastics for each custom 3D printed component is as follows.
+                    </p>
+
+                    <section id="concept-evaluation">
+
+                        <div class="table-container">
+
+                            <table class="benchmark-table">
+
+                                <thead>
+                                    <tr>
+                                        <th>Material</th>
+                                        <th>Components</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <th>Acrylonitrile Butadiene Styrene (ABS) </th>
+                                        <td>Main Block, Main Block Thread Sleeve, Servo Latch, Servo Gate, and IMU Gate
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Polyamides (Nylon 12 / PA 12) </th>
+                                        <td>Motor Housing-Track, Mitre Gear 1, Mitre Gear 2, Gear 1 Couple, Gear 2
+                                            Couple, and Gear 2 Bearing Couple </td>
+                                    </tr>
+
+
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <p class="paragraph-box">
+                        Components with the chosen material Nylon 12 are components subject to larger shearing
+                        loads due to structural layout and contact forces. Nylon 12 is a suitable choice for these
+                        components because it is impact resistant, fatigue resistant, flexible, and offers a large
+                        durability. It has an ultimate strength ranging from 40-85 MPa. PETG may have worked well,
+                        but it has a higher density and generally isn't as flexible as Nylon 12. This flexibility offers
+                        more resilience to the new structural loading scheme that now takes on more stress.
+                    </p>
+
+                    <p class="paragraph-box">
+                        The component that currently takes the most load is Mitre Gear 2. This load
+                        imparts torsional and transverse shear stresses. For this reason,
+                        a simulation was conducted on Mitre Gear 2 for which a 10 N force is applied to a tooth of Mitre
+                        Gear 2.
+                        The 10 N force simulates the momentary theoretical force from Mitre Gear 1 on Mitre Gear 2
+                        (originating from the worm gear motor). Mitre Gear 2
+                        was constrained at the end of the screw end to simulated a momentary catch. The simulation
+                        determines the Von Mises stress distribution.
+                    </p>
 
                     <!-- SIMULATION VIDEO -->
                     <div class="video-wrapper">
@@ -1797,15 +1989,209 @@
 
                     </div>
 
-
-                    <!-- PARAGRAPH BOX -->
                     <p class="paragraph-box">
-                        A simulation of the Von Mises stress distribution under a 10 N load
-                        with a fixed end is shown above. It can be seen that if the component were caught (fixed at the
-                        end)
-                        the the maximum Von Mises stress would still be a fifth of the yield stress for Nylon 12, which
-                        is between
-                        40 MPa and 50 MPa.
+                        The Von Mises stress distribution determined in the simulation shows that even for this extreme
+                        loading scenario
+                        the Von Mises stress peaks with 6 MPa and 9 MPa which is well below the yield strength of Nylon
+                        12 ranging
+                        from 40 MPa to 60 MPa depending on the manufacturing process. This suggests that future design
+                        iterations may
+                        even be able to cut cost and manufacturing and assembly complexity
+                        by changing to cheaper and easier to manufacture materials.
+                    </p>
+
+                    <p class="paragraph-box">
+                        Lastly, components with the chosen material of ABS are materials for which the allowable
+                        stresses wouldn't be required to be as high as that of the Nylon 12 components. These
+                        components also featured significantly less variation and possible extrema in loading. ABS was
+                        chosen over other plastics such as PLA because of its durability and lower density.
+                        Although ABS is generally more challenging to manufacture using a 3D printer given its
+                        higher bed and extruder temperature of 95-110 degrees Celsius and 220 to 250 degrees
+                        Celsius, respectively, its increased durability gives it the advantage over PLA for a similar
+                        price.
+                    </p>
+
+                    <h3> Prototyping Considerations </h3>
+
+                    <p class="paragraph-box">
+                        With prototyping in mind, custom components feature 3D printing recommendations given the
+                        material
+                        and component. The current assembly process for 3D printed custom component prototyping is
+                        stated below.
+                    </p>
+
+                    <ol>
+                        <li>3D print the ABS components in ABS and the Nylon components in Nylon, following the printing
+                            and finishing methods outlined in the full design.</li>
+
+                        <li>Cold-weld the Main Block Thread Sleeve to the Main Block.</li>
+
+                        <li>Screw the Spring Gate onto the servo motor.</li>
+
+                        <li>Constrain the servo motor using the Servo Latch, ensuring that the Spring Gate sits flush
+                            with the Main Block wall while maintaining minimal resistance during movement.</li>
+
+                        <li>Attach the IMU to the IMU Gate.</li>
+
+                        <li>Generously apply WD-40 to the hinges and insert them into the designated hinge slots on the
+                            Main Block.</li>
+
+                        <li>Attach the worm gear motor to the Motor Track Housing.</li>
+
+                        <li>Generously apply WD-40 to the track guides on the Main Block.</li>
+
+                        <li>Slide the Motor Track Housing into the track guides on the Main Block.</li>
+
+                        <li>Generously apply WD-40 to the Screw on Mitre Gear 2, ensuring it is evenly distributed.</li>
+
+                        <li>Screw in the screw on Mitre Gear 2 so that it protrudes approximately 5 mm from the Main
+                            Block wall.</li>
+
+                        <li>Constrain Mitre Gear 1 to the worm gear motor.</li>
+
+                        <li>Insert the Gear 2 Bearing Couple and loosely attach the Gear 2 Couple.</li>
+
+                        <li>Loosely attach the Gear 1 Couple to Mitre Gear 2, ensuring that the ball of the Gear 1
+                            Couple is correctly seated within the socket of the Gear 2 Couple.</li>
+
+                        <li>Adjust the mechanism until proper meshing between the two mitre gears is achieved.</li>
+
+                        <li>Tighten the bolts in the mechanism slightly beyond the initial point of resistance.</li>
+
+                        <li>Route the wires from the IMU, servo motor, and worm gear motor to the electronics
+                            compartment housing the Arduino.</li>
+                    </ol>
+
+                    <h3> High Volume Production Considerations </h3>
+
+                    <p class="paragraph-box">
+                        High volume production of custom components is layed out in the table below.
+                    </p>
+
+                    <section id="concept-evaluation">
+
+                        <div class="table-container">
+
+                            <table class="benchmark-table">
+
+                                <thead>
+                                    <tr>
+                                        <th>Prototyping Material</th>
+                                        <th>High Volume Production Material, Process, and Reasoning</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <th>Acrylonitrile Butadiene Styrene (ABS) </th>
+                                        <td>Using high volume production
+                                            processes, this component
+                                            would be made of ABS and
+                                            made an Injection Molding
+                                            Process. This process is chosen
+                                            as injection molding offers
+                                            faster production times and is
+                                            compatible with ABS as the
+                                            material. Its compatibility
+                                            enables optimal convergence
+                                            of material stress and uses.
+                                            Most of the ABS components
+                                            are relatively geometrically
+                                            simple, which makes this
+                                            process more suitable.
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Polyamides (Nylon 12 / PA 12) </th>
+                                        <td>Using high
+                                            volume production processes,
+                                            this component would be made
+                                            of Nylon. This is because the
+                                            high-volume production
+                                            process chosen is Multi Jet
+                                            Fusion (MJK). This process is
+                                            chosen because the component
+                                            was originally designed to be
+                                            made from Nylon 12 for 3D
+                                            printing. The component is
+                                            made of Nylon 12 because it is
+                                            impact resistant, fatigue
+                                            resistant, flexible, durable, and
+                                            has an ultimate strength
+                                            ranging from 40-85 MPa.
+                                            These characteristics are
+                                            favorable for the Mitre Gear 1.
+                                        </td>
+                                    </tr>
+
+
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <div class="section-heading">
+                        <h2>
+                            <span class="accent">G.</span>
+                            Detailed Design 2.0
+                        </h2>
+                    </div>
+
+                    <p class="paragraph-box">
+                        The above quantitative and qualitative analyses have lead to the current version of my
+                        detailed design for the ME382 course-wide
+                        Rube Goldberg machine sub-system #22. Appropriately name, Spring Power.
+                    </p>
+
+                    <div class="actions">
+
+                        <a class="btn ghost" href="assets/detailed-design-2.pdf" download>
+                            Download design ↓
+                        </a>
+
+                    </div>
+
+
+                    <!-- ELEMENT I -->
+                    <div class="section-heading">
+                        <h2>
+                            <span class="accent">I.</span>
+                            Further Simulation, Testing, and Data Collection
+                        </h2>
+                    </div>
+
+
+                    <p class="paragraph-box">
+                        Three functions are of considerable interest to the functionality
+                        of the design. The first is timing, how quickly the output force
+                        occurs after the input force is sensed, and how quickly the system
+                        can be reset. The second is how efficient the gearing mechanism is.
+                        That is how much torque is produced at the screw given the input
+                        of the worm gear motor? Furthermore, what factors reduce this
+                        efficiency, and does it have a considerable effect on predicting
+                        the amount of turn in some period at the screw? Finally, does the
+                        actual output force achieve the estimated output force?
+                    </p>
+
+                    <p class="paragraph-box">
+                        Prior to beginning any testing an assembly can be put together
+                        in Fusion 360 (or another similar software) that defines the
+                        joints relationships between all the stationary and moving
+                        components (the Main Block being the fulcrum). This enables a
+                        theoretical functioning time of the system. This timing can then
+                        be the datum for the real-world functioning time of the system.
+                        For a more encompassing analysis of the output torque this same
+                        simulation can be used for which estimated contact pressures
+                        between the Main Block and the screw, the Gear 1 Couple and the
+                        Gear 2 Couple, and the two mitres. The results of output torque
+                        can then be the datum for actual measured timing and output torque.
+                        Finally, the output force of the system was supposed from the
+                        get-go through energy analysis. It would be beneficial to measure
+                        the output force. If the force is lower, the mechanical functions
+                        of the system should be traced back and analyzed to observe
+                        possible unaccounted for or underestimate losses of energy.
                     </p>
 
                 </div>
@@ -1828,111 +2214,34 @@
                 <div class="project-content">
 
                     <div class="section-heading">
-
                         <h2>
-                            Element <span class="accent">01</span>
+                            <span class="accent">J.</span>
+                            External Evaluation
                         </h2>
-
-                        <p>
-                            Documentation of external evaluation.
-                        </p>
-
-                    </div>
-
-                    <!-- SIMULATION VIDEO -->
-                    <div class="video-wrapper">
-
-                        <video src="assets/stress-analysis-trimmed.mp4" autoplay loop muted playsinline controls
-                            preload="auto">
-                        </video>
-
-                        <div class="caption">
-                            A simulation of the Von Mises stress distribution under a 10 N load
-                            with a fixed end.
-                        </div>
-
                     </div>
 
 
-                    <!-- PARAGRAPH BOX -->
-                    <p class="paragraph-box">
-                        A simulation of the Von Mises stress distribution under a 10 N load
-                        with a fixed end is shown above. It can be seen that if the component were caught (fixed at the
-                        end)
-                        the the maximum Von Mises stress would still be a fifth of the yield stress for Nylon 12, which
-                        is between
-                        40 MPa and 50 MPa.
-                    </p>
-
-
-                    <!-- IMAGE WITH SIDE TEXT -->
-                    <div class="container">
-
-                        <img src="assets/gear-one.png" alt="Gear design one">
-
-                        <p>
-                            Centered text next to the image
-                        </p>
-
-                    </div>
-
-
-                    <!-- IMAGE WITH CAPTION -->
-                    <figure class="card">
-
-                        <img src="assets/gear-two.png" alt="Gear design two">
-
-                        <figcaption>
-                            Centered caption below
-                        </figcaption>
-
-                    </figure>
-
-
-                    <!-- PARAGRAPH BOX -->
-                    <p class="paragraph-box">
-                        A paragraph.
-                    </p>
 
                     <div class="section-heading">
-
                         <h2>
-                            Element <span class="accent">02</span>
+                            <span class="accent">K.</span>
+                            Reflection
                         </h2>
-
-                        <p>
-                            Reflection on the design project.
-                        </p>
-
                     </div>
 
-                    <!-- PARAGRAPH BOX -->
-                    <p class="paragraph-box">
-                        A paragraph.
-                    </p>
 
                     <div class="section-heading">
-
                         <h2>
-                            Element <span class="accent">03</span>
+                            <span class="accent">L.</span>
+                            Recommendations
                         </h2>
-
-                        <p>
-                            Presentation of the designers recommendations.
-                        </p>
-
                     </div>
 
-                    <!-- IMAGE WITH CAPTION -->
-                    <figure class="card">
 
-                        <img src="assets/gear-two.png" alt="Gear design two">
 
-                        <figcaption>
-                            Centered caption below
-                        </figcaption>
 
-                    </figure>
+
+
 
                 </div>
 
