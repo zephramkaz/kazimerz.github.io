@@ -43,24 +43,33 @@ document.querySelector('#year').textContent =
 // IMAGE LIGHTBOX
 // ========================================
 
-// Select the lightbox and its image element
 const lightbox = document.querySelector('#lightbox');
-const lightboxImage = lightbox.querySelector('img');
 
-// Open the lightbox when a gallery image is clicked
-document.querySelectorAll('[data-full]').forEach(button => {
-    button.addEventListener('click', () => {
+if (lightbox) {
 
-        // Set the full-size image source
-        lightboxImage.src = button.dataset.full;
+    const lightboxImage = lightbox.querySelector('img');
 
-        // Copy the image description for accessibility
-        lightboxImage.alt = button.querySelector('img').alt;
+    document.querySelectorAll('[data-full]').forEach(button => {
+        button.addEventListener('click', () => {
 
-        // Display the lightbox
-        lightbox.showModal();
+            lightboxImage.src = button.dataset.full;
+            lightboxImage.alt = button.querySelector('img').alt;
+
+            lightbox.showModal();
+        });
     });
-});
+
+    lightbox.querySelector('.close-lightbox')
+        .addEventListener('click', () => {
+            lightbox.close();
+        });
+
+    lightbox.addEventListener('click', event => {
+        if (event.target === lightbox) {
+            lightbox.close();
+        }
+    });
+}
 
 
 // ========================================
