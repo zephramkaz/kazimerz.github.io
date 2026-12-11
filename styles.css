@@ -534,13 +534,9 @@ h4 {
 
 }
 
-.paragraph-box-emphasis {
-    margin: 28px;
-    font-size: 32px;
+.emphasis-italic {
     font-style: italic;
-    font-weight: bold;
 }
-
 
 .container {
     margin-left: 30px;
